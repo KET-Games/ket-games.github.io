@@ -221,7 +221,7 @@ p { margin: 0 0 1em; }
 .hero {
   position: relative;
   overflow: hidden;
-  padding: clamp(2.5rem, 7vw, 5.5rem) 0 clamp(4rem, 8vw, 6.5rem);
+  padding: clamp(3rem, 2vw, 1.5rem) 0 clamp(4rem, 8vw, 6.5rem);
   text-align: center;
   background:
     radial-gradient(ellipse 70% 55% at 50% 0%, rgba(255, 255, 255, 0.09), transparent 70%),
